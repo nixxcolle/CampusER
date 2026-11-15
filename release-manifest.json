@@ -1,5 +1,5 @@
 {
-  "release": "32971059dd06dccc",
+  "release": "9ad702676e27e2c0",
   "files": [
     {
       "file": "campus-data.js",
@@ -15,11 +15,11 @@
     },
     {
       "file": "emergency-attention.css",
-      "sha256": "32ef476077575aecedfa315234caea1861ddbcc32d9fe9af001ed5641e83e936"
+      "sha256": "294416cee44eadc524964a77490376c358847a364de8a6f55deba8a40d9f072b"
     },
     {
       "file": "emergency-attention.js",
-      "sha256": "ec3491b317d1bf80d51c76e050ed70f884dabc7840165a8c895b971a119606ac"
+      "sha256": "5d399e796075f5241a1ae2efcd68eb2506b2dc8799ca44d8b65ba111d849005c"
     },
     {
       "file": "eoc-brand.css",
@@ -71,7 +71,7 @@
     },
     {
       "file": "index.html",
-      "sha256": "c0d2b9e173041fe0ac65b7814cf24455b7bf831d1ed1ce782d7c68267dfbed13"
+      "sha256": "afe74632caeafccc46c23899cb1fc111c39289bf5cfb21ace8dd78a8aea81493"
     },
     {
       "file": "manifest.json",
@@ -179,7 +179,7 @@
     },
     {
       "file": "sw.js",
-      "sha256": "1d3e87090378bf1728c12538dc435b58d63903c8ba3690d800c65d88f57058ad"
+      "sha256": "3531a3cd559e161cdee61e62d411a80d58ae0f59136e54b9ac75b3ec0289a3eb"
     }
   ]
 }

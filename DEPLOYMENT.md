@@ -20,7 +20,7 @@ Deploy the files listed in `release-manifest.json` plus the manifest itself and 
 
 The Pi reads its own PostgreSQL incidents while GitHub Pages reads Supabase. Database synchronization is a separate implementation step. Preserve full hardware Event IDs in the Pi data mapping. Older Pi APIs still show **Not tracked** and unavailable response counts; the response-workflow backend exposes saved statuses and receipts after its migration.
 
-Emergency popups are created only by new-arrival events. Signing in, refreshing history, or repeating a poll does not add old records to the popup. Separate new events remain separate cards until their saved status is acknowledged or resolved. Closing the popup keeps those cards in the alert tray. Legacy Pi APIs retain the previous unavailable-status behavior; the frontend never invents a saved receipt.
+Emergency popups are created only by new-arrival events. Signing in, refreshing history, or repeating a poll does not add old records to the popup. Separate new events remain separate cards until their saved status is acknowledged or resolved. Closing the popup keeps those cards available through the top alert indicator; the duplicate floating tray is removed. The selected emergency card retains its red highlight. Legacy Pi APIs retain the previous unavailable-status behavior; the frontend never invents a saved receipt.
 
 ## General broadcast and acknowledgment
 
